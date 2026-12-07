@@ -9,12 +9,12 @@
 # Maintainer      : MaxMind.com
 # Maintainer URL  : http://www.maxmind.com/
 # List source URL : https://dev.maxmind.com/geoip/geoip2/geolite2/
-# Source File Date: Fri Nov 27 21:45:07 UTC 2026
+# Source File Date: Sat Dec  5 01:30:57 UTC 2026
 #
 # Category        : geolocation
-# Version         : 32
+# Version         : 33
 #
-# This File Date  : Tue Dec  1 07:45:19 UTC 2026
+# This File Date  : Mon Dec  7 07:45:19 UTC 2026
 # Update Frequency: 7 days 
 # Aggregation     : none
 # Entries         : 851 subnets, 2720284 unique IPs
@@ -75,7 +75,6 @@
 37.230.133.0/24
 37.252.224.0/24
 44.30.41.0/24
-44.30.85.0/24
 44.30.99.0/24
 44.30.168.0/24
 44.30.191.0/24
@@ -403,6 +402,7 @@
 131.229.196.9
 131.229.197.9
 131.229.199.9
+134.49.89.0/24
 134.82.75.208/29
 134.238.101.96/27
 134.238.101.128/25
@@ -478,7 +478,6 @@
 149.126.128.0/19
 149.170.58.0/24
 150.228.46.0/23
-151.244.68.0/24
 151.244.252.0/24
 152.53.9.0/24
 152.89.232.0/22
@@ -671,6 +670,7 @@
 185.234.160.0/22
 185.236.192.0/22
 185.254.121.0/24
+187.40.21.0/24
 188.64.24.0/21
 188.64.104.0/21
 188.95.69.0/24
