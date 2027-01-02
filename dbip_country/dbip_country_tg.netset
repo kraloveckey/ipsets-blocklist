@@ -8,13 +8,13 @@
 #
 # Maintainer      : DB-IP.com
 # Maintainer URL  : https://db-ip.com/
-# List source URL : https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz
-# Source File Date: Tue Dec  1 06:48:03 UTC 2026
+# List source URL : https://download.db-ip.com/free/dbip-country-lite-2027-01.csv.gz
+# Source File Date: Fri Jan  1 07:47:56 UTC 2027
 #
 # Category        : geolocation
-# Version         : 5
+# Version         : 6
 #
-# This File Date  : Tue Dec  1 07:46:13 UTC 2026
+# This File Date  : Sat Jan  2 07:46:08 UTC 2027
 # Update Frequency: 30 days 
 # Aggregation     : none
 # Entries         : 37 subnets, 359300 unique IPs
@@ -23,6 +23,7 @@
 # Processed with FireWALL-E's iprange
 #
 41.78.136.0/22
+41.180.172.0/24
 41.191.68.0/25
 41.207.160.0/19
 51.222.214.232/30
@@ -58,4 +59,3 @@
 196.198.191.0/24
 196.199.191.0/24
 197.148.96.0/19
-212.32.93.0/24
